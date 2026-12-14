@@ -186,7 +186,7 @@ Add application screenshots to `docs/screenshots/` and keep the filenames below,
 ## Project documentation
 
 - [Demo script](docs/DEMO_SCRIPT.md)
-- [AI usage declaration](AI_USAGE.md) — add this file before final submission, as required by the assignment brief.
+- [AI usage declaration](AI_USAGE.md) 
 
 ## Assignment context
 
