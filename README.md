@@ -125,7 +125,7 @@ Open:
 src/config/apiKeys.ts
 ```
 
-Add your own REST Countries API key according to the structure in `src/config/apiKeys.example.ts`.
+
 
 **Important:** `src/config/apiKeys.ts` is intentionally excluded from Git. Do not commit API keys or other secrets. Each developer must configure their own local key.
 
@@ -170,8 +170,6 @@ npm run lint
 ```
 
 ## Screenshots
-
-Add application screenshots to `docs/screenshots/` and keep the filenames below, or update the paths in this section to match the screenshots you add.
 
 | Screen / feature | Screenshot |
 |---|---|
